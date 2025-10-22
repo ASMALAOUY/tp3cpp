@@ -17,7 +17,7 @@ public:
 
     CompteBancaire(const string& nomTitulaire, double montant)
         : titulaire(nomTitulaire), solde(montant) {
-        cout << "[Constructeur paramétré] Compte créé pour " << titulaire
+        cout << "[Constructeur parametre] Compte cree pour " << titulaire
              << " avec un solde de " << solde << " DH" << endl;
     }
 
